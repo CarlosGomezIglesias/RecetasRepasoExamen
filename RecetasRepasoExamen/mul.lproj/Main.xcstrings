@@ -1,0 +1,167 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "2TF-Ly-HA8.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"Ingredients:\"; ObjectID = \"2TF-Ly-HA8\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Ingredients:"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ingredientes"
+          }
+        }
+      }
+    },
+    "5B3-V8-p15.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"-Ingredients list\"; ObjectID = \"5B3-V8-p15\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "-Ingredients list"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "-Lista de Ingredientes"
+          }
+        }
+      }
+    },
+    "Fjh-60-T1m.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"Type\"; ObjectID = \"Fjh-60-T1m\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Type"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tipo"
+          }
+        }
+      }
+    },
+    "iJM-Rx-Mqu.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"Recipe Name\"; ObjectID = \"iJM-Rx-Mqu\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Recipe Name"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nombre de receta"
+          }
+        }
+      }
+    },
+    "JPb-ap-Qnf.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"-Instructions list\"; ObjectID = \"JPb-ap-Qnf\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "-Instructions list"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "-Lista de instrucciones"
+          }
+        }
+      }
+    },
+    "Lfa-0V-5wj.title" : {
+      "comment" : "Class = \"UINavigationItem\"; title = \"Recipe List\"; ObjectID = \"Lfa-0V-5wj\";",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Recipe List"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lista de recetas"
+          }
+        }
+      }
+    },
+    "MMZ-Vy-ZX4.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"Difficulty\"; ObjectID = \"MMZ-Vy-ZX4\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Difficulty"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dificultad"
+          }
+        }
+      }
+    },
+    "NjK-SN-Rex.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"Instructions:\"; ObjectID = \"NjK-SN-Rex\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Instructions:"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Instrucciones:"
+          }
+        }
+      }
+    },
+    "PmD-J8-m1a.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"Recipe Name\"; ObjectID = \"PmD-J8-m1a\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Recipe Name"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nombre de la receta"
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}
